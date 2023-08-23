@@ -18,3 +18,10 @@ This is a basic wiki with id/lores that correspond with item names.
 * ID=#A014 TEXTURE=vitamine_d MATCHITEM=rabbit_stew
 * ID=#A015 TEXTURE=vitamine_e MATCHITEM=rabbit_stew
 * ID=#A016 TEXTURE=vitamine_f MATCHITEM=rabbit_stew
+* ID=# MODEL= MATCHITEM=
+* ID=# MODEL= MATCHITEM=
+* ID=# MODEL= MATCHITEM=
+* ID=# MODEL= MATCHITEM=
+* ID=# MODEL= MATCHITEM=
+* ID=# MODEL= MATCHITEM=
+* ID=# MODEL= MATCHITEM=
