@@ -1,7 +1,7 @@
 # Welcome to the RealLifeCityRS wiki!
 This is a basic wiki with id/lores that correspond with item names.
 
-* ID=# MODEL= MATCHITEM=
+## Item Id's
 * ID=#A001 MODEL=dagger MATCHITEM=stone_sword
 * ID=#A002 MODEL=devilsbrigade MATCHITEM=stone_sword
 * ID=#A003 MODEL=bayonet MATCHITEM=iron_sword
@@ -57,21 +57,8 @@ This is a basic wiki with id/lores that correspond with item names.
 * ID=#A053 TEXTURE=wiet MATCHITEM=poisonous_potato
 * ID=#A054 MODEL=wiet_paars MATCHITEM=poisonous_potato
 * ID=#A055 MODEL=cocaine MATCHITEM=sugar
-* ID=#A056 MODEL= MATCHITEM=
-* ID=#A057 MODEL= MATCHITEM=
-* ID=#A058 MODEL= MATCHITEM=
-* ID=#A059 MODEL= MATCHITEM=
-* ID=#A060 MODEL= MATCHITEM=
-* ID=#A061 MODEL= MATCHITEM=
-* ID=#A062 MODEL= MATCHITEM=
-* ID=#A063 MODEL= MATCHITEM=
-* ID=#A064 MODEL= MATCHITEM=
-* ID=#A065 MODEL= MATCHITEM=
-* ID=#A066 MODEL= MATCHITEM=
-* ID=#A067 MODEL= MATCHITEM=
-* ID=#A068 MODEL= MATCHITEM=
-* ID=#A069 MODEL= MATCHITEM=
-* ID=#A070 MODEL= MATCHITEM=
+
+## Clothing Id's
 
 
 
