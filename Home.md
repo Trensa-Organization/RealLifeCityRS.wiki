@@ -54,46 +54,24 @@ This is a basic wiki with id/lores that correspond with item names.
 * ID=#A050 MODEL=samsung_s10 MATCHITEM=blaze_powder
 * ID=#A051 MODEL=samsung_s20_ultra MATCHITEM=blaze_powder
 * ID=#A052 MODEL=xiaomi_mi11_ultra MATCHITEM=blaze_powder
-* ID=#A053 MODEL= MATCHITEM=blaze_powder
-* ID=#A054 MODEL= MATCHITEM=blaze_powder
-* ID=#A055 MODEL= MATCHITEM=blaze_powder
-* ID=#A056 MODEL= MATCHITEM=blaze_powder
-* ID=#A057 MODEL= MATCHITEM=blaze_powder
-* ID=#A058 MODEL= MATCHITEM=blaze_powder
-* ID=#A059 MODEL= MATCHITEM=blaze_powder
-* ID=#A060 MODEL= MATCHITEM=blaze_powder
-* ID=#A061 MODEL= MATCHITEM=blaze_powder
-* ID=#A062 MODEL= MATCHITEM=blaze_powder
-* ID=#A063 MODEL= MATCHITEM=blaze_powder
-* ID=#A064 MODEL= MATCHITEM=blaze_powder
-* ID=#A065 MODEL= MATCHITEM=blaze_powder
-* ID=#A066 MODEL= MATCHITEM=blaze_powder
-* ID=#A067 MODEL= MATCHITEM=blaze_powder
-* ID=#A068 MODEL= MATCHITEM=blaze_powder
-* ID=#A069 MODEL= MATCHITEM=blaze_powder
-* ID=#A070 MODEL= MATCHITEM=blaze_powder
-* ID=#A0 MODEL= MATCHITEM=blaze_powder
-* ID=#A0 MODEL= MATCHITEM=blaze_powder
-* ID=#A0 MODEL= MATCHITEM=blaze_powder
-* ID=#A0 MODEL= MATCHITEM=blaze_powder
-* ID=#A0 MODEL= MATCHITEM=blaze_powder
-* ID=#A0 MODEL= MATCHITEM=blaze_powder
-* ID=#A0 MODEL= MATCHITEM=blaze_powder
-* ID=#A0 MODEL= MATCHITEM=blaze_powder
-* ID=#A0 MODEL= MATCHITEM=blaze_powder
-* ID=#A0 MODEL= MATCHITEM=blaze_powder
-* ID=#A0 MODEL= MATCHITEM=blaze_powder
-* ID=#A0 MODEL= MATCHITEM=blaze_powder
-* ID=#A0 MODEL= MATCHITEM=blaze_powder
-* ID=#A0 MODEL= MATCHITEM=blaze_powder
-* ID=#A0 MODEL= MATCHITEM=blaze_powder
-* ID=#A0 MODEL= MATCHITEM=blaze_powder
-* ID=#A0 MODEL= MATCHITEM=blaze_powder
-* ID=#A0 MODEL= MATCHITEM=blaze_powder
-* ID=#A0 MODEL= MATCHITEM=blaze_powder
-* ID=#A0 MODEL= MATCHITEM=blaze_powder
-
-
+* ID=#A053 TEXTURE=wiet MATCHITEM=poisonous_potato
+* ID=#A054 MODEL=wiet_paars MATCHITEM=poisonous_potato
+* ID=#A055 MODEL=cocaine MATCHITEM=sugar
+* ID=#A056 MODEL= MATCHITEM=
+* ID=#A057 MODEL= MATCHITEM=
+* ID=#A058 MODEL= MATCHITEM=
+* ID=#A059 MODEL= MATCHITEM=
+* ID=#A060 MODEL= MATCHITEM=
+* ID=#A061 MODEL= MATCHITEM=
+* ID=#A062 MODEL= MATCHITEM=
+* ID=#A063 MODEL= MATCHITEM=
+* ID=#A064 MODEL= MATCHITEM=
+* ID=#A065 MODEL= MATCHITEM=
+* ID=#A066 MODEL= MATCHITEM=
+* ID=#A067 MODEL= MATCHITEM=
+* ID=#A068 MODEL= MATCHITEM=
+* ID=#A069 MODEL= MATCHITEM=
+* ID=#A070 MODEL= MATCHITEM=
 
 
 
