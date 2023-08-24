@@ -1,3 +1,4 @@
+# Welcome to the RealLifeCityRS wiki! (Version Expanded And Enhanced‐1.16.5)
 This is a basic wiki with id/lores that correspond with item/clothing names.
 
 ## Item Id's
